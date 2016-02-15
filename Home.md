@@ -3,7 +3,7 @@
 | URL | Status | Info |
 |------|---|---|
 | `http://artspots.ru/api/` | ![DOWN](https://img.shields.io/badge/-DOWN-red.svg) | Production endpoint |
-| `http://test.artspots.ru/api/` | ![DOWN](https://img.shields.io/badge/-DOWN-red.svg) | Development endpoint |
+| `http://test.artspots.ru/api/` | ![UP](https://img.shields.io/badge/-UP-green.svg) | Development endpoint |
 
 # Methods
 
