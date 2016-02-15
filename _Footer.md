@@ -1,3 +1,1 @@
-
-***
-_artspots_
+_artspots.api.manuals_
