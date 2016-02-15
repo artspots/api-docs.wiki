@@ -1,6 +1,9 @@
 # Endpoints
 
-`http://artspots.ru/api/`
+| URL | Status | Info |
+|------|---|---|
+| `http://artspots.ru/api/` | ![DOWN](https://img.shields.io/badge/-DOWN-red.svg) | Production endpoint |
+| `http://test.artspots.ru/api/` | ![DOWN](https://img.shields.io/badge/-DOWN-red.svg) | Development endpoint |
 
 # Methods
 
@@ -52,5 +55,4 @@ Response comes in common form, with `artworks` array in following format:
 | _photo.title_ | String | Title of the photo |
 | _photo.thmb_ | String | Thumbnail, small preview, URL |
 | _photo.big_ | String | Full resolution photo, URL |
-
 
