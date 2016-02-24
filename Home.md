@@ -5,6 +5,22 @@
 | `http://artspots.ru/api/` | ![](http://eu.ehub.im/service-status/status-badge/artspots.api) | Production endpoint |
 | `http://test.artspots.ru/api/` | ![](http://eu.ehub.im/service-status/status-badge/artspots.test) | Development endpoint |
 
+# Object formats
+
+This chapter contains format of all the objects that may be returned by the API. We will not describe format of objects inside each particular method, but reference to this chapter will be assumed.
+
+### Photo
+
+This object represents photo.
+
+| Parameter | Note | Description |
+|------|---|---|
+| id | String | Unique identity of the object |
+| title | String, optional | Title of the photo |
+| thmbnail | URL | Thmbnail image (150x200) |
+| fullres | URL | Full resolution photo |
+| blurred | URL, optional | Blurred variant of full resolution photo |
+
 # Methods
 
 All methods should send parameters in accordance with `Content-Type: application/json` format. API reponds with the same `application/json` format.
@@ -52,6 +68,3 @@ Response comes in common form, with `artworks` array in following format:
 | _artist.name_ | String | Artist name |
 | _artist.photo_ | String | Artists picture, URL |
 | photos | Array | Photos of the artwork |
-| _photo.title_ | String | Title of the photo |
-| _photo.thmb_ | String | Thumbnail, small preview, URL |
-| _photo.big_ | String | Full resolution photo, URL |
