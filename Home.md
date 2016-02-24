@@ -17,7 +17,7 @@ This object represents photo.
 |------|---|---|
 | id | String | Unique identity of the object |
 | title | String, optional | Title of the photo |
-| thmbnail | URL | Thmbnail image (150x200) |
+| thumbnail | URL | Thmbnail image (150x200) |
 | fullres | URL | Full resolution photo |
 | blurred | URL, optional | Blurred variant of full resolution photo |
 
