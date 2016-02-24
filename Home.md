@@ -21,6 +21,16 @@ This object represents photo.
 | fullres | URL | Full resolution photo |
 | blurred | URL, optional | Blurred variant of full resolution photo |
 
+### Artist
+
+This object represents artist.
+
+| Parameter | Note | Description |
+|------|---|---|
+| id | String | Unique identity of the object |
+| name | String | Username of the artist |
+| photo | URL | Photo of the artist |
+
 # Methods
 
 All methods should send parameters in accordance with `Content-Type: application/json` format. API reponds with the same `application/json` format.
