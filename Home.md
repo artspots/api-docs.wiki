@@ -74,7 +74,4 @@ Response comes in common form, with `artworks` array in following format:
 | status | Object | Artwork status |
 | _status.code_ | Integer | Code of artwork status. 0 – artwork is available, 1 – artwork is stolen, 2 – artwork is destroyed |
 | artists | Array, optional | Artists that performed the artwork (may be empty) |
-| _artist.id_ | String | Unique identity of the artist |
-| _artist.name_ | String | Artist name |
-| _artist.photo_ | String | Artists picture, URL |
 | photos | Array | Photos of the artwork |
