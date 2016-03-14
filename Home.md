@@ -48,6 +48,7 @@ This object represents artwork.
 | Parameter | Note | Description |
 |------|---|---|
 | id | String | Unique identity of the artwork |
+| url | String | Public web URL to the artwork |
 | name | String | Title of the artwork |
 | description | String | Artwork description |
 | deployDate | String | Date when artwork was published/created |
@@ -56,6 +57,7 @@ This object represents artwork.
 | _status.code_ | Integer | Code of artwork status. 0 – artwork is available, 1 – artwork is stolen, 2 – artwork is destroyed |
 | artists | Array, optional | Artists that performed the artwork (may be empty) |
 | photos | Array | Photos of the artwork |
+| icon | Object | Main photo of the artwork |
 
 
 # Methods
