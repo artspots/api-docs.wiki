@@ -2,7 +2,7 @@
 
 | URL | Status | Info |
 |------|---|---|
-| `http://artspots.ru/api/` | ![](http://eu.ehub.im/service-status/status-badge/artspots.api) | Production endpoint |
+| `https://artspots.ru/api/` | ![](http://eu.ehub.im/service-status/status-badge/artspots.api) | Production endpoint |
 | `http://test.artspots.ru/api/` | ![](http://eu.ehub.im/service-status/status-badge/artspots.test) | Development endpoint |
 
 # Object formats
